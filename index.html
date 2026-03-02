@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <!-- SEO meta tags -->
+  <title>Bilal Sabir Juice Point | Luxury Fresh Juices & Fast Food in Ambiri Kala</title>
+  <meta name="description" content="Premium fresh juices, milkshakes, biryani & fast food on Indus Highway N-55, Ambiri Kala. 4.2★ rated. Family seating, outdoor area. Call now!">
+  <meta name="keywords" content="Ambiri Kala, Karak KPK, Indus Highway N-55, juice point, fast food, biryani, zinger burger, fresh juices">
+  <meta name="author" content="Gifted by Muhammad Iqbal s/o Dawar Ali Khan (Saikot)">
+  <!-- Google Fonts (external but typography essential) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (free icons, internal styling only, external for simplicity but premium look) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ---------- RESET & VARIABLES ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #0a0a0a;
+      background: radial-gradient(circle at 30% 10%, #1a1a1a, #030303);
+      color: #f5f5f5;
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ---------- GLASSMORPHISM BASE & GLOW ---------- */
+    .glass-card {
+      background: rgba(20, 20, 20, 0.6);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 215, 0, 0.15);
+      border-radius: 28px;
+      box-shadow: 0 20px 40px -12px rgba(0,0,0,0.8), 0 0 0 1px rgba(255, 215, 0, 0.2) inset, 0 0 20px rgba(255, 200, 0, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .glass-card:hover {
+      box-shadow: 0 25px 45px -10px #000, 0 0 0 2px rgba(255, 200, 50, 0.6) inset, 0 0 35px #ffaa33;
+      transform: translateY(-6px);
+    }
+
+    /* ---------- STICKY NAVIGATION ---------- */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(5, 5, 5, 0.7);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255, 170, 50, 0.35);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.8);
+      padding: 0.8rem 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .nav-logo a {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #f9d423 0%, #fdaa33 80%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 1px;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #f0e6d2;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1.1rem;
+      border-bottom: 2px solid transparent;
+      transition: 0.3s;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #fbbf24;
+      color: #ffd966;
+      text-shadow: 0 0 8px #ffaa33;
+    }
+    .nav-call {
+      background: #d4a017;
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      color: #0a0a0a !important;
+      font-weight: 600;
+      border: 1px solid #f1c40f;
+      box-shadow: 0 0 15px #fbbf24;
+    }
+
+    /* ---------- FLOATING FRUIT & SPLASH EFFECTS ---------- */
+    .hero-splash {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .splash-blob {
+      position: absolute;
+      width: 350px;
+      height: 350px;
+      background: radial-gradient(circle at 30% 30%, #ffb347, #ff7e05, #cc5500);
+      filter: blur(60px);
+      opacity: 0.25;
+      border-radius: 60% 40% 70% 30%;
+      top: -100px;
+      right: -50px;
+      animation: floatBlob 12s infinite alternate ease-in-out;
+      z-index: -1;
+    }
+
+    .splash-blob2 {
+      width: 400px;
+      height: 400px;
+      background: #ff8c1a;
+      filter: blur(80px);
+      bottom: -150px;
+      left: -100px;
+      top: auto;
+      right: auto;
+      opacity: 0.15;
+      border-radius: 50%;
+      animation: floatBlob2 15s infinite alternate;
+    }
+
+    @keyframes floatBlob {
+      0% { transform: translate(0, 0) scale(1) rotate(0deg); }
+      100% { transform: translate(80px, 40px) scale(1.2) rotate(15deg); }
+    }
+    @keyframes floatBlob2 {
+      0% { transform: translate(0, 0) scale(1) rotate(0deg); }
+      100% { transform: translate(-50px, -70px) scale(1.4) rotate(-20deg); }
+    }
+
+    /* fruit floating items */
+    .floating-fruit {
+      position: absolute;
+      font-size: 2.4rem;
+      opacity: 0.3;
+      filter: drop-shadow(0 0 10px #ffb347);
+      animation: fruitMove 9s infinite alternate;
+      pointer-events: none;
+      z-index: -1;
+    }
+    .fruit-1 { top: 15%; left: 5%; animation-duration: 8s; }
+    .fruit-2 { bottom: 10%; right: 8%; animation-duration: 11s; font-size: 3rem; }
+    .fruit-3 { top: 50%; left: 15%; animation-duration: 14s; }
+    .fruit-4 { bottom: 30%; left: 20%; animation-duration: 10s; }
+    @keyframes fruitMove {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(-30px) rotate(15deg); }
+    }
+
+    /* light particle effect */
+    .particle {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: #fff9e6;
+      border-radius: 50%;
+      box-shadow: 0 0 15px 4px #fbbf24;
+      opacity: 0.4;
+      animation: twinkle 3s infinite;
+    }
+    @keyframes twinkle {
+      0%,100%{ opacity: 0.2; transform: scale(1); }
+      50%{ opacity: 0.8; transform: scale(1.6); }
+    }
+
+    /* ---------- CUSTOM LOGO BADGE (CIRCLE + SVG TEXT PATH) ---------- */
+    .logo-badge {
+      position: relative;
+      width: 200px;
+      height: 200px;
+      margin: 1rem auto 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      filter: drop-shadow(0 0 20px #ffaa33);
+      animation: glowPulse 3s infinite;
+    }
+    @keyframes glowPulse {
+      0% { filter: drop-shadow(0 0 10px #f9a826); }
+      50% { filter: drop-shadow(0 0 28px #fdbb4c); }
+      100% { filter: drop-shadow(0 0 10px #f9a826); }
+    }
+    .logo-badge svg {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      left: 0;
+      top: 0;
+      overflow: visible;
+    }
+    .badge-circle-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      fill: #f5e6b0;
+      text-shadow: 0 0 5px #ffbf00;
+    }
+    .badge-icon {
+      position: relative;
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0,0,0,0.3);
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      backdrop-filter: blur(4px);
+      border: 2px solid rgba(255,215,0,0.8);
+      box-shadow: 0 0 30px #fbbf24;
+    }
+    .badge-icon i {
+      font-size: 3rem;
+      color: #f5c542;
+      filter: drop-shadow(0 0 8px orange);
+    }
+    .badge-icon span {
+      font-size: 0.7rem;
+      color: #ffe5aa;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    /* ---------- BUTTON STYLES ---------- */
+    .btn {
+      display: inline-block;
+      background: transparent;
+      border: 2px solid #fbbf24;
+      color: #fbbf24;
+      padding: 0.9rem 2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: all 0.25s;
+      text-decoration: none;
+      box-shadow: 0 0 12px rgba(255,180,40,0.4);
+    }
+    .btn-gold {
+      background: #fbbf24;
+      color: #0f0f0f;
+      border: 2px solid #f5b41a;
+    }
+    .btn-gold:hover {
+      background: #ffd966;
+      box-shadow: 0 0 30px #fbbf24;
+      transform: scale(1.05);
+    }
+    .btn-outline:hover {
+      background: #fbbf24;
+      color: #0a0a0a;
+      box-shadow: 0 0 30px #fd9e2b;
+    }
+
+    /* ---------- MODAL ---------- */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.85);
+      backdrop-filter: blur(8px);
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      animation: zoomFade 0.25s ease;
+    }
+    @keyframes zoomFade {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .modal-content {
+      background: #1c1c1e;
+      width: 90%;
+      max-width: 800px;
+      max-height: 85vh;
+      overflow-y: auto;
+      border-radius: 42px;
+      border: 1px solid rgba(255,200,70,0.6);
+      box-shadow: 0 0 60px #b87c10;
+      padding: 2rem;
+      color: #f2e5c4;
+    }
+    .close-modal {
+      float: right;
+      font-size: 2.2rem;
+      cursor: pointer;
+      color: #fbbf24;
+    }
+    .menu-category {
+      margin: 1.5rem 0 0.8rem;
+      font-size: 1.8rem;
+      font-family: 'Playfair Display', serif;
+      border-bottom: 2px solid #f6b83d;
+      padding-bottom: 5px;
+    }
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px,1fr));
+      gap: 0.8rem 1.5rem;
+    }
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px dashed #b48b4a;
+      padding: 0.5rem 0;
+    }
+
+    /* ---------- SERVICES / REVIEWS CARDS ---------- */
+    .services-grid, .review-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1.8rem;
+      margin: 2rem 0;
+    }
+    .service-card {
+      background: rgba(30,30,30,0.7);
+      backdrop-filter: blur(8px);
+      border: 1px solid #997a44;
+      border-radius: 30px;
+      padding: 1.8rem 1rem;
+      text-align: center;
+      transition: 0.3s;
+    }
+    .service-card i {
+      font-size: 2.6rem;
+      color: #fbbf24;
+      filter: drop-shadow(0 0 12px orange);
+    }
+    .star-gold {
+      color: #f5b342;
+      text-shadow: 0 0 8px #f0a500;
+    }
+
+    /* ---------- LOCATION IFRAME ---------- */
+    .map-container {
+      border-radius: 32px;
+      overflow: hidden;
+      border: 2px solid #fbbf24;
+      box-shadow: 0 0 35px #a5660e;
+    }
+
+    /* ---------- CONTACT FORM (simple UI) ---------- */
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      background: rgba(15,15,15,0.8);
+      border: 1px solid #dcb158;
+      border-radius: 30px;
+      padding: 0.9rem 1.2rem;
+      color: white;
+      margin: 0.7rem 0;
+      backdrop-filter: blur(5px);
+    }
+    .contact-form button {
+      background: #fbbf24;
+      border: none;
+      padding: 1rem 2rem;
+      border-radius: 60px;
+      font-weight: 700;
+    }
+
+    /* ---------- FOOTER CREDIT ---------- */
+    .credit-special {
+      background: linear-gradient(145deg, #0f0f0f, #231b0e);
+      padding: 1rem;
+      text-align: center;
+      border-top: 1px solid #fbbf24;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: #e3c985;
+      text-shadow: 0 0 12px #f5b81b;
+      letter-spacing: 1px;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 700px) {
+      .sticky-nav {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      .nav-links {
+        justify-content: center;
+        gap: 1rem;
+      }
+      .hero .headline {
+        font-size: 2.2rem;
+      }
+    }
+    section {
+      padding: 3rem 5%;
+    }
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      color: #fbdfa4;
+    }
+  </style>
+</head>
+<body>
+
+<!-- STICKY NAVIGATION (blur effect) -->
+<nav class="sticky-nav">
+  <div class="nav-logo"><a href="#home">Bilal Sabir</a></div>
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#location">Location</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:+923009714032" class="nav-call"><i class="fas fa-phone-alt"></i> Call</a>
+  </div>
+</nav>
+
+<!-- HERO SECTION with splash, floating fruits, particles -->
+<section id="home" class="hero-splash" style="position: relative; min-height: 85vh; display: flex; align-items: center; justify-content: center; text-align: center;">
+  <div class="splash-blob"></div>
+  <div class="splash-blob splash-blob2"></div>
+  <!-- floating fruit icons (using FA) -->
+  <div class="floating-fruit fruit-1"><i class="fas fa-lemon"></i></div>
+  <div class="floating-fruit fruit-2"><i class="fas fa-apple-alt"></i></div>
+  <div class="floating-fruit fruit-3"><i class="fas fa-orange"></i></div>
+  <div class="floating-fruit fruit-4"><i class="fas fa-water"></i></div>
+  <!-- random particles -->
+  <div class="particle" style="top: 20%; left: 15%;"></div>
+  <div class="particle" style="top: 70%; left: 80%; animation-delay: 1s;"></div>
+  <div class="particle" style="top: 40%; left: 70%; animation-delay: 2s;"></div>
+  <div class="particle" style="top: 85%; left: 25%;"></div>
+
+  <div style="max-width: 1000px; padding: 1rem; position: relative; z-index: 10;">
+    <!-- LOGO BADGE (custom circular with text path) -->
+    <div class="logo-badge">
+      <svg viewBox="0 0 200 200">
+        <defs>
+          <path id="circlePath" d="M 40,100 A 60,60 0 1 1 160,100 A 60,60 0 1 1 40,100" fill="none" />
+        </defs>
+        <circle cx="100" cy="100" r="70" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="4 6" />
+        <text class="badge-circle-text" fill="#f5cB7e" font-size="12" font-weight="bold">
+          <textPath href="#circlePath" startOffset="20%" side="left">⚡ Bilal Sabir Juice Point ⚡</textPath>
+        </text>
+        <text class="badge-circle-text" fill="#f5cB7e" font-size="12" font-weight="bold">
+          <textPath href="#circlePath" startOffset="70%" side="right">& Fast Food Centre ✦</textPath>
+        </text>
+      </svg>
+      <div class="badge-icon">
+        <i class="fas fa-glass-water"></i>
+        <span>Fresh • Pure • Delicious</span>
+      </div>
+    </div>
+
+    <h1 class="headline" style="font-family: 'Playfair Display', serif; font-size: 3.4rem; font-weight: 900; background: linear-gradient(145deg, #fbe9b1, #f4a950); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin: 0.5rem 0;">Luxury Fresh Juices & Delicious Fast Food</h1>
+    <p style="font-size: 1.6rem; font-weight: 300; color: #ffe4b1;">Premium Taste in the Heart of Ambiri Kala</p>
+    <div style="display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; margin: 2rem 0;">
+      <a href="tel:+923009714032" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Call Now</a>
+      <a href="https://wa.me/923009714032" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> WhatsApp Order</a>
+      <button class="btn btn-outline" id="viewMenuBtn"><i class="fas fa-utensils"></i> View Menu</button>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL POPUP (MENU) -->
+<div id="menuModal" class="modal">
+  <div class="modal-content">
+    <span class="close-modal" id="closeModalBtn">&times;</span>
+    <h2 style="color:#fbbf24;">📋 Full Menu</h2>
+    <!-- scrollable categories -->
+    <div style="max-height: 65vh; overflow-y: auto; padding-right: 10px;">
+      <div class="menu-category">🥤 Fresh Juices</div>
+      <div class="menu-grid">
+        <div class="menu-item"><span>Mango Juice</span> <span>Rs 220</span></div>
+        <div class="menu-item"><span>Apple Juice</span> <span>Rs 250</span></div>
+        <div class="menu-item"><span>Pineapple Juice</span> <span>Rs 270</span></div>
+        <div class="menu-item"><span>Pomegranate Juice</span> <span>Rs 290</span></div>
+        <div class="menu-item"><span>Seasonal Special</span> <span>Rs ---</span></div>
+      </div>
+      <div class="menu-category">🥛 Milkshakes & Ice Cream</div>
+      <div class="menu-grid">
+        <div class="menu-item"><span>Banana Shake</span> <span>Rs 240</span></div>
+        <div class="menu-item"><span>Chocolate Shake</span> <span>Rs 280</span></div>
+        <div class="menu-item"><span>Mixed Ice Cream Shake</span> <span>Rs 320</span></div>
+        <div class="menu-item"><span>Soft Ice Cream</span> <span>Rs 150</span></div>
+        <div class="menu-item"><span>Special Dessert Ice Cream</span> <span>Rs 390</span></div>
+      </div>
+      <div class="menu-category">🍛 Biryani & Fast Food</div>
+      <div class="menu-grid">
+        <div class="menu-item"><span>Special Chicken Biryani</span> <span>Rs 350</span></div>
+        <div class="menu-item"><span>Zinger Burger</span> <span>Rs 320</span></div>
+        <div class="menu-item"><span>Fries</span> <span>Rs 180</span></div>
+        <div class="menu-item"><span>Sandwiches</span> <span>Rs 250</span></div>
+        <div class="menu-item"><span>Snacks</span> <span>Rs ---</span></div>
+      </div>
+      <div class="menu-category">🥤 Cold Drinks</div>
+      <div class="menu-grid">
+        <div class="menu-item"><span>Soft Drinks</span> <span>Rs 80</span></div>
+        <div class="menu-item"><span>Mineral Water</span> <span>Rs 60</span></div>
+        <div class="menu-item"><span>Energy Drinks</span> <span>Rs 200</span></div>
+      </div>
+    </div>
+    <p style="text-align: right; margin-top: 1rem;">*Prices may vary</p>
+  </div>
+</div>
+
+<!-- SERVICES SECTION -->
+<section id="services">
+  <h2 style="text-align: center;">✨ Our Premium Services</h2>
+  <div class="services-grid">
+    <div class="service-card"><i class="fas fa-leaf"></i><h3>Fresh & Hygienic</h3><p>Ingredients sourced daily</p></div>
+    <div class="service-card"><i class="fas fa-people-arrows"></i><h3>Family Sitting Area</h3><p>Comfortable space</p></div>
+    <div class="service-card"><i class="fas fa-tree"></i><h3>Outdoor Seating</h3><p>Enjoy nature</p></div>
+    <div class="service-card"><i class="fas fa-sparkles"></i><h3>Clean Environment</h3><p>Sterilized & tidy</p></div>
+    <div class="service-card"><i class="fas fa-smile"></i><h3>Friendly Staff</h3><p>Always ready to help</p></div>
+    <div class="service-card"><i class="fas fa-cash-register"></i><h3>Cash Accepted</h3><p>Easy payments</p></div>
+  </div>
+</section>
+
+<!-- REVIEWS SECTION with 4.2 stars & testimonials -->
+<section id="reviews" style="background: rgba(0,0,0,0.3);">
+  <h2 style="text-align: center;">⭐ Customer Reviews</h2>
+  <div style="display: flex; justify-content: center; align-items: center; gap: 1.5rem; flex-wrap: wrap;">
+    <div style="font-size: 4rem; font-weight: 900; color: #fbbf24;">4.2</div>
+    <div style="font-size: 2rem;" class="star-gold">
+      <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+    </div>
+    <div style="font-size: 1.5rem;">based on 205 Google Reviews</div>
+  </div>
+  <div class="review-grid">
+    <div class="glass-card" style="padding: 1.5rem;"><i class="fas fa-quote-left" style="color:#f5b342;"></i> “Best juice in Ambiri Kala, very fresh!” <br/>— <b>Ali R.</b> ⭐⭐⭐⭐⭐</div>
+    <div class="glass-card" style="padding: 1.5rem;"><i class="fas fa-quote-left" style="color:#f5b342;"></i> “Family sitting and outdoor area is amazing” <br/>— <b>Sana K.</b> ⭐⭐⭐⭐</div>
+    <div class="glass-card" style="padding: 1.5rem;"><i class="fas fa-quote-left" style="color:#f5b342;"></i> “Zinger burger and shakes top notch!” <br/>— <b>Usman T.</b> ⭐⭐⭐⭐⭐</div>
+  </div>
+  <p style="text-align: center; font-size: 1.2rem; margin-top: 1.5rem;">✨ We continuously improve quality and service based on customer feedback.</p>
+</section>
+
+<!-- LOCATION SECTION with Map -->
+<section id="location">
+  <h2 style="text-align: center;"><i class="fas fa-map-pin" style="color: #fbbf24;"></i> Our Location</h2>
+  <p style="text-align: center; font-size: 1.3rem;">3239+F3Q, Indus Hwy, N-55, Ambiri Kala, Pakistan</p>
+  <div class="map-container" style="max-width: 900px; margin: 2rem auto;">
+    <iframe src="https://maps.google.com/maps?q=3239%2BF3Q%20Indus%20Hwy%20N-55%20Ambiri%20Kala%20Pakistan&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+
+<!-- CONTACT SECTION with buttons + simple form -->
+<section id="contact">
+  <h2 style="text-align: center;">📞 Get in Touch</h2>
+  <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin: 2rem 0;">
+    <a href="tel:+923009714032" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Call Now</a>
+    <a href="https://wa.me/923009714032" class="btn btn-outline"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    <a href="#" class="btn btn-outline"><i class="fab fa-facebook-f"></i> Facebook</a>
+  </div>
+  <!-- simple contact form UI with glow -->
+  <div style="max-width: 600px; margin: auto;" class="glass-card" style="padding: 2rem;">
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" />
+      <input type="email" placeholder="Email Address" />
+      <textarea rows="3" placeholder="How can we help?"></textarea>
+      <button class="btn btn-gold" type="button">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER with hours, social, copyright, and special credit -->
+<footer style="background: #070707; padding: 2rem 5% 0.5rem; border-top: 2px solid #bb8822;">
+  <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
+    <div><i class="fas fa-clock"></i> Business Hours: 10 AM – 11 PM (Daily)</div>
+    <div>
+      <a href="#" style="color: #fbbf24; font-size: 1.8rem; margin: 0 0.5rem;"><i class="fab fa-facebook"></i></a>
+      <a href="#" style="color: #fbbf24; font-size: 1.8rem; margin: 0 0.5rem;"><i class="fab fa-instagram"></i></a>
+      <a href="#" style="color: #fbbf24; font-size: 1.8rem; margin: 0 0.5rem;"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <div>© 2025 Bilal Sabir Juice Point</div>
+  </div>
+  <!-- special credit line as requested -->
+  <div class="credit-special">
+    ✦ This website is gifted by Muhammad Iqbal s/o Dawar Ali Khan (Saikot) ✦
+  </div>
+</footer>
+
+<!-- internal JavaScript -->
+<script>
+  (function() {
+    // Modal functionality
+    const modal = document.getElementById('menuModal');
+    const viewBtn = document.getElementById('viewMenuBtn');
+    const closeBtn = document.getElementById('closeModalBtn');
+
+    function openModal() {
+      modal.style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal() {
+      modal.style.display = 'none';
+      document.body.style.overflow = 'auto';
+    }
+
+    viewBtn.addEventListener('click', openModal);
+    closeBtn.addEventListener('click', closeModal);
+
+    // click outside to close
+    window.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    // optional: any additional smoothness
+    // sticky nav already handled by CSS
+  })();
+</script>
+
+<!-- small extra style for responsiveness of modal -->
+<style>
+  @media (max-width: 500px) {
+    .menu-grid { grid-template-columns: 1fr; }
+    .modal-content { padding: 1.2rem; }
+    .logo-badge { width: 150px; height: 150px; }
+  }
+  .fa-star, .fa-star-half-alt { color: #fbcb6e; }
+  .btn, .glass-card { transition: all 0.2s; }
+</style>
+
+</body>
+</html>
